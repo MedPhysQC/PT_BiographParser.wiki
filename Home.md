@@ -26,7 +26,7 @@ A config.json files for analysis at dicom_series level is provided.
 
 The config describes 1 different actions for the module:
 
-* **parse** Extracts the information from the embedded xml file. The tag used for the embedding is supplied by the parameter "user_private_tag".
+* **parse** Extracts the information from the embedded xml file. The tag used for the embedding is supplied by the parameter "use_private_tag".
 
 ### meta
 <FIXME!>
